@@ -71,8 +71,8 @@
       "startDate": "2021",
       "summary": "Peer review for various scientific journals and conferences:",
       "highlights": [
-        "Journals: <ul><li><a href='https://jmlr.org/tmlr/'>Transactions on Machine Learning Research (TMLR)</a> [expert reviewer]</li> <li><a href='https://joss.theoj.org/'>Journal of Open Source Software (JOSS)</a></li> <li><a href='https://pubsonline.informs.org/journal/trsc'>Transportation Science</a></li> <li><a href='https://www.sciencedirect.com/journal/transportation-research'>Transportation Research</a></li></ul>",
-        "Conferences: <ul><li><a href='https://neurips.cc/'>NeurIPS</a> (2023, 2025)</li> <li><a href='https://logconference.org/'>Learning on Graphs Conference</a> (2024, 2025)</li> <li><a href='https://icml.cc/'>ICML</a> (2023)</li> <li><a href='https://juliacon.org/'>JuliaCon</a> (2021-2025)</li></ul>"
+        "Journals:\n\n- [Transactions on Machine Learning Research (TMLR)](https://jmlr.org/tmlr/) [expert reviewer]\n- [Journal of Open Source Software (JOSS)](https://joss.theoj.org/)\n- [Transportation Science](https://pubsonline.informs.org/journal/trsc)\n- [Transportation Research](https://www.sciencedirect.com/journal/transportation-research)",
+        "Conferences:\n\n- [NeurIPS](https://neurips.cc/) (2023, 2025)\n- [Learning on Graphs Conference](https://logconference.org/) (2024, 2025)\n- [ICML](https://icml.cc/) (2023)\n- [JuliaCon](https://juliacon.org/) (2021-2025)"
       ]
     },
     {

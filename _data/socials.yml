@@ -1,0 +1,11 @@
+# this file contains the social media links and usernames of the author
+# the socials will be displayed in the order they are defined here
+# for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
+email: guillaume.dalle@enpc.fr # your email address
+scholar_userid: d5HjFgUAAAAJ # your Google Scholar ID
+orcid_id: 0000-0003-4866-1687 # your ORCID ID
+hal_id: guillaume-dalle # your HAL ID
+github_username: gdalle # your GitHub user name
+linkedin_username: guillaume-dalle # your LinkedIn user name
+work_url: https://www.lvmt.fr/equipe/guillaume-dalle/ # work page URL
+bluesky_url: https://bsky.app/profile/gdalle.bsky.social # your bluesky URL
